@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.DS_Store
+out
+website/
+docs-minimind/
+
+# local uv environment
+.venv/
+
+# local model weights / checkpoints
+minimind-3/
+out/
+*.pth
+*.safetensors
+*.gguf
+*.pt
