@@ -46,15 +46,6 @@ MiniMind 是一个「从 0 手写大模型全流程」的开源教程项目：�
 
 ## 我的环境
 
-| 项 | 值 |
-|---|---|
-| 服务器 | 4 × NVIDIA L40（46GB），驱动 570.124.06，CUDA 12.8 |
-| Python | 3.10.20（`uv venv`） |
-| torch | 2.6.0+cu124（`torch.cuda.is_available() == True`） |
-| transformers | 4.57.6 |
-| numpy | 1.26.4 |
-| 包管理 | uv（缓存目录 `~/.cache/uv`，venv 通过硬链接复用缓存） |
-
 环境复现：
 
 ```bash
