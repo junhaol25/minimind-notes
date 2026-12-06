@@ -121,7 +121,7 @@ source .venv/bin/activate
 
 | 日期 | 实验 | 命令 / 配置 | 结果 | 备注 |
 |---|---|---|---|---|
-| 2026-11-27 | 环境验证 | `.venv/bin/python -c "import torch; print(torch.cuda.is_available())"` | `True`，识别 4 张 L40 | 冒烟测试通过 |
+| 2026-11-27 | 环境验证 | `.venv/bin/python -c "import torch; print(torch.cuda.is_available())"` | `True`| 冒烟测试通过 |
 |  |  |  |  |  |
 
 ## 学习日志
