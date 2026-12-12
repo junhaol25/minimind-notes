@@ -11,6 +11,9 @@ docs-minimind/
 # local model weights / checkpoints
 minimind-3/
 out/
+checkpoints/
+wandb/
+swanlab/
 *.pth
 *.safetensors
 *.gguf
