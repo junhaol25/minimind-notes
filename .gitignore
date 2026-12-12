@@ -15,3 +15,8 @@ out/
 *.safetensors
 *.gguf
 *.pt
+
+# local dataset files (downloaded separately, too large for git)
+dataset/*.jsonl
+dataset/.msc
+dataset/.mv
